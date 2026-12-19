@@ -4,7 +4,7 @@
             ..,;:ccc,.                             --------- 
           ......''';lxO.                           OS: Kali Linux, Red Hat, Windows, Ubuntu, Android
 .....''''..........,:ld;                           Host: Mossé Cybersecurity Insitute 
-           .';;;:::;,,.x,                          Kernel: Ethical Hacker, Vulnerability Researcher (13x CVEs)
+           .';;;:::;,,.x,                          Kernel: Ethical Hacker, Vulnerability Researcher (40x CVEs)
       ..'''.            0Xxoc:,.  ...              Uptime: 29 years 
   ....                ,ONkc;,;cokOdc',.            Programming Languages: JavaScript, Python
  .                   OMo           ':ddo.          Offensive Security: Metasploit, BurpSuite, Nmap, Mimikatz
